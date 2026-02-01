@@ -1,0 +1,25 @@
+{
+  "name": "Tabungan Harian",
+  "short_name": "Tabungan",
+  "description": "Aplikasi tabungan harian untuk mencatat setoran dan penarikan uang dengan notifikasi Telegram",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#9d4edd",
+  "orientation": "portrait",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiByeD0iNDgiIGZpbGw9IiMwMEEwRkYiLz4KPHBhdGggZD0iTTE5MiAxMjhDMTkyIDE2NC4yIDE2NC4yIDE5MiAxMjggMTkyQzkxLjgyIDE5MiA2NCAxNjQuMiA2NCAxMjhDNjQgOTEuODIgOTEuODIgNjQgMTI4IDY0QzE2NC4yIDY0IDE5MiA5MS44MiAxOTIgMTI4WiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzQ3XzQwKSIvPgo8cGF0aCBkPSJNMTI4IDI0MEMxNjcuMjIgMjQwIDIwMCAyMDcuMjIgMjAwIDE2OEMyMDAgMTI4Ljc4IDE2Ny4yMiA5NiAxMjggOTZDODguNzgxIDk2IDU2IDEyOC43OCA1NiAxNjhDNTYgMjA3LjIyIDg4Ljc4MSAyNDAgMTI4IDI0MFoiIGZpbGw9IiNGRkZGRkUiLz4KPHBhdGggZD0iTTE0NCAxNTJIMTEyVjEyMEgxNDRWMTUyWiIgZmlsbD0iIzAwQTBERiIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyXzQ3XzQwIiB4MT0iMTI4IiB5MT0iNjQiIHgyPSIxMjgiIHkyPSIxOTIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzlENEVERCIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MzYxRUUiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4=",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiByeD0iNDgiIGZpbGw9IiMwMEEwRkYiLz4KPHBhdGggZD0iTTE5MiAxMjhDMTkyIDE2NC4yIDE2NC4yIDE5MiAxMjggMTkyQzkxLjgyIDE5MiA2NCAxNjQuMiA2NCAxMjhDNjQgOTEuODIgOTEuODIgNjQgMTI4IDY0QzE2NC4yIDY0IDE5MiA5MS44MiAxOTIgMTI4WiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzQ3XzQwKSIvPgo8cGF0aCBkPSJNMTI4IDI0MEMxNjcuMjIgMjQwIDIwMCAyMDcuMjIgMjAwIDE2OEMyMDAgMTI4Ljc4IDE2Ny4yMiA5NiAxMjggOTZDODguNzgxIDk2IDU2IDEyOC43OCA1NiAxNjhDNTYgMjA3LjIyIDg4Ljc4MSAyNDAgMTI4IDI0MFoiIGZpbGw9IiNGRkZGRkUiLz4KPHBhdGggZD0iTTE0NCAxNTJIMTEyVjEyMEgxNDRWMTUyWiIgZmlsbD0iIzAwQTBERiIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyXzQ3XzQwIiB4MT0iMTI4IiB5MT0iNjQiIHgyPSIxMjgiIHkyPSIxOTIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzlENEVERCIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0MzYxRUUiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8L3N2Zz4=",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
